@@ -1,13 +1,13 @@
 Hi, I'm Rohit 👋
 
 🎓 B.Tech CSE Student
-💻 Learning Core Java & MERN Stack
+💻 Learning Core Java & Spring Boot
 🚀 Building strong programming and development skills
 
 🔧 Currently Learning:
 - Core Java
 - Object-Oriented Programming
-- Web Development (MERN)
+- Backend Development (Spring Boot)
 
 📈 Goal:
-Become a skilled Software Developer and crack top placements.
+Become a skilled Software Developer and crack top placements
